@@ -60,3 +60,41 @@ cordova build --release
 In that case `config.xml` is not modified.
 
 If `chcpbuild.options` not used - plugin will use preferences from the project's main `config.xml`.
+
+##### config-file url preference
+
+```json
+"config-file": "https://url/to/your/chcp.json"
+```
+
+or
+
+```json
+"config-file": {
+    "url": "https://url/to/your/chcp.json"
+}
+```
+
+##### auto-download preference
+
+```json
+"auto-download": {
+    "enabled": false
+}
+```
+
+##### auto-install preference
+
+```json
+"auto-install": {
+    "enabled": false
+}
+```
+
+##### native-interface preference
+
+```json
+"native-interface": {
+    "version": 5
+}
+```
