@@ -7,9 +7,6 @@
 - **How plugin works**
   - [Update workflow](https://github.com/nordnet/cordova-hot-code-push/wiki/Update-workflow)
   - [How web project files are stored and updated](https://github.com/nordnet/cordova-hot-code-push/wiki/How-web-project-files-are-stored-and-updated)
-- **Additional utils**
-  - [Cordova Hot Code Push CLI client](https://github.com/nordnet/cordova-hot-code-push/wiki/Cordova-Hot-Code-Push-CLI-client)
-  - [Local Development Plugin](https://github.com/nordnet/cordova-hot-code-push/wiki/Local-Development-Plugin)
 - [config.xml preferences](https://github.com/nordnet/cordova-hot-code-push/wiki/Cordova-config-preferences)
 - [Plugin configuration files](https://github.com/nordnet/cordova-hot-code-push/wiki/Plugin-configuration-files)
   - [Application config](https://github.com/nordnet/cordova-hot-code-push/wiki/Application-config)
@@ -23,6 +20,9 @@
   - [Change plugin preferences on runtime](https://github.com/nordnet/cordova-hot-code-push/wiki/Change-plugin-preferences-on-runtime)
   - [Request application update through the store](https://github.com/nordnet/cordova-hot-code-push/wiki/Request-application-update-through-the-store)
   - [Error codes](https://github.com/nordnet/cordova-hot-code-push/wiki/Error-codes)
+- **Additional utils**
+  - [Cordova Hot Code Push CLI client](https://github.com/nordnet/cordova-hot-code-push/wiki/Cordova-Hot-Code-Push-CLI-client)
+  - [Local Development Plugin](https://github.com/nordnet/cordova-hot-code-push/wiki/Local-Development-Plugin)
 - **Migrating from previous versions**
   - [Migrating from v1.2.x to v1.3.x](https://github.com/nordnet/cordova-hot-code-push/wiki/Migrating-from-v1.2.x-to-v1.3.x)
   - [Migrating from v1.0.x to v1.1.x](https://github.com/nordnet/cordova-hot-code-push/wiki/Migrating-from-v1.0.x-to-v1.1.x)
