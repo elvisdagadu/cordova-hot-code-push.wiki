@@ -2,8 +2,8 @@
 - [Supported platforms](https://github.com/nordnet/cordova-hot-code-push/wiki/Supported-platforms)
 - [Installation](https://github.com/nordnet/cordova-hot-code-push/wiki/Installation)
 - **Quick start guides**
-  - [Quick start guide for Cordova project](https://github.com/nordnet/cordova-hot-code-push/wiki/Quick-start-guide-for-Cordova-project)
-  - [Quick start guide for Ionic project](https://github.com/nordnet/cordova-hot-code-push/wiki/Quick-start-guide-for-Ionic-project)
+  - [Cordova application](https://github.com/nordnet/cordova-hot-code-push/wiki/Quick-start-guide-for-Cordova-project)
+  - [Ionic application](https://github.com/nordnet/cordova-hot-code-push/wiki/Quick-start-guide-for-Ionic-project)
 - **How plugin works**
   - [Update workflow](https://github.com/nordnet/cordova-hot-code-push/wiki/Update-workflow)
   - [How web project files are stored and updated](https://github.com/nordnet/cordova-hot-code-push/wiki/How-web-project-files-are-stored-and-updated)
