@@ -1,4 +1,4 @@
-- [Description](https://github.com/nordnet/cordova-hot-code-push/wiki/Description)
+- [Description](https://github.com/nordnet/cordova-hot-code-push/wiki)
 - [Supported platforms](https://github.com/nordnet/cordova-hot-code-push/wiki/Supported-platforms)
 - [Installation](https://github.com/nordnet/cordova-hot-code-push/wiki/Installation)
 - Quick start guides
