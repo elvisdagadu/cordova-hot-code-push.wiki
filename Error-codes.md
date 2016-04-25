@@ -1,6 +1,19 @@
 During the update download/installation process some errors can occur. You can match error code from the callback/event to the properties in `chcp.error` object.
 
-Before v1.2.0 you had to use actual values. From now on, please, use named constants to make your code more readable and less dependent on the actual values. For example, instead of `if (error.code == -2)` use `if (error.code == chcp.error.APPLICATION_BUILD_VERSION_TOO_LOW)`.
+Before v1.2.0 you had to use actual values. From now on, please, use named constants to make your code more readable and less dependent on the actual values. For example, instead of
+
+```js
+if (error.code == -2) {
+  // do something
+}
+``` 
+use 
+
+```js
+if (error.code == chcp.error.APPLICATION_BUILD_VERSION_TOO_LOW) {
+  // do something
+}
+```
 
 List of errors:
 
