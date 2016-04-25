@@ -57,7 +57,7 @@ At some point we release a new version and publish it on the server with the con
 }
 ```
 
-When plugin loads that new config from the server and sees, that it's `min_native_interface` is higher then the `<native-interface />` in `config.xml` - it's not gonna load new release. Instead, it will send `chcp_updateLoadFailed` notification with error, stating that application update is required. In details this is described in [Request application update through the store](#request-application-update-through-the-store) section below.
+When plugin loads that new config from the server and sees, that it's `min_native_interface` is higher then the `<native-interface />` in `config.xml` - it's not gonna load new release. Instead, it will send `chcp_updateLoadFailed` notification with error, stating that application update is required. In details this is described in [Request application update through the store](https://github.com/nordnet/cordova-hot-code-push/wiki/Request-application-update-through-the-store) section below.
 
 **Note:** right now you can't specify different values for `min_native_interface` for different platforms. But this can be added later, if needed.
 
@@ -67,7 +67,7 @@ Defines when to perform the update. Supported values are:
 - `resume` - install the update when application is resumed from background state.
 - `now` - install update as soon as it has been downloaded.
 
-You can disable automatic installation through the JavaScript. How to do that - read in [JavaScript module](#javascript-module) section.
+You can disable automatic installation through the JavaScript. How to do that - read in [JavaScript module](https://github.com/nordnet/cordova-hot-code-push/wiki/JavaScript-module) section.
 
 ##### android_identifier
 Package name of the Android version of the application. If defined - used to redirect user to the applications page on the Google Play Store.
