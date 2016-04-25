@@ -1,4 +1,4 @@
-The plugin uses two main configuration files:
+Plugin uses two main configuration files:
 - [Application config](#application-config) - holds release related information: release version, required build version for the native side and so on.
 - [Content manifest](#content-manifest) - holds information about project files: their names and hashes.
 
