@@ -1,4 +1,4 @@
-In this guide we will show how quickly you can test this plugin and start using it for development. For that we will install [development add-on](#local-development-add-on).
+In this guide we will show how quickly you can test this plugin and start using it for development. For that we will install [development add-on](https://github.com/nordnet/cordova-hot-code-push/wiki/Local-Development-Plugin).
 
 1. Create new Cordova project using command line interface and add iOS/Android platforms:
 
