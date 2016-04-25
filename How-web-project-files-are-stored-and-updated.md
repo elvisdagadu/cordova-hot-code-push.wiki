@@ -11,11 +11,11 @@ When you are developing your app - you might get confused: done some changes, la
 
 - Manually uninstall the app, and then execute `cordova run`.
 - Increase build version of your app to force the plugin to reinstall the `www` folder. You can do it by setting `android-versionCode` and `ios-CFBundleVersion` in `config.xml`.
-- Install [local development add-on](#local-development-add-on) and let him handle folder reset for you. It will increase the build version of the app on each build, so you don't have to do it manually.
+- Install [local development add-on](https://github.com/nordnet/cordova-hot-code-push/wiki/Local-Development-Plugin) and let him handle folder reset for you. It will increase the build version of the app on each build, so you don't have to do it manually.
 
 That was a short intro, so you could get the general idea. Now lets dig into more details.
 
-As you will read in [Configuration files](#configuration-files) section - there is an application config, called `chcp.json`. In it there is a `release` preference, which defines version of your web content. It is a required preference and should be unique for every release. It is constructed by the CLI client like so: `yyyy.MM.dd-HH.mm.ss` (i.e., `2015.09.01-13.30.35`).
+As you will read in [Configuration files](https://github.com/nordnet/cordova-hot-code-push/wiki/Plugin-configuration-files) section - there is an application config, called `chcp.json`. In it there is a `release` preference, which defines version of your web content. It is a required preference and should be unique for every release. It is constructed by the CLI client like so: `yyyy.MM.dd-HH.mm.ss` (i.e., `2015.09.01-13.30.35`).
 
 For each release plugin creates a folder with this name on the external storage, and puts in it all your web files. It is a base url for your project. This approach helps to solve several problems:
 
