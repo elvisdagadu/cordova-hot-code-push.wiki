@@ -8,7 +8,7 @@ function installationCallback(error) {
 ```
 If installation fails - `error` parameter will have the details of what went wrong. Otherwise - it's `null`.
 
-Lets extend previous example and perform the installation as soon as update is loaded.
+Lets create an example performs the installation as soon as update is loaded.
 
 ```js
 var app = {
