@@ -1,4 +1,4 @@
-This requires cordova 5.0+ (current stable 1.3.0)
+This requires cordova 5.0+ (current stable 1.3.2)
 
 ```sh
 cordova plugin add cordova-hot-code-push-plugin
