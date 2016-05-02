@@ -45,4 +45,6 @@ Then `file` value should be set relative to this folder as shown in the example 
 ##### hash
 MD5 hash of the file. Used to detect if file has been changed since last release. Also, used as a checksum to validate that loaded file is not corrupted.
 
-**Be advised:** always update your `chcp.manifest` file after every change in the files of the web project. Otherwise plugin is not gonna detect any changes and won't update the app.
+**Important:** always update your `chcp.manifest` file after every change in the files of the web project. Otherwise plugin is not gonna detect any changes and won't update the app.
+
+**Important:** if you updated your manifest file and uploaded files on the server, but get `checksum of file .... doesn't match the checksum ... from manifest` - please, check that your server is not caching files. If he does - in that case it can return old files to the app, and this will result into error.
