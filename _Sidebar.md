@@ -23,6 +23,7 @@
 - **Additional utils**
   - [Cordova Hot Code Push CLI client](https://github.com/nordnet/cordova-hot-code-push/wiki/Cordova-Hot-Code-Push-CLI-client)
   - [Local Development Plugin](https://github.com/nordnet/cordova-hot-code-push/wiki/Local-Development-Plugin)
+- [App Store FAQ](https://github.com/nordnet/cordova-hot-code-push/wiki/App-Store-FAQ)
 - **Migrating from previous versions**
   - [Migrating from v1.2.x to v1.3.x](https://github.com/nordnet/cordova-hot-code-push/wiki/Migrating-from-v1.2.x-to-v1.3.x)
   - [Migrating from v1.0.x to v1.1.x](https://github.com/nordnet/cordova-hot-code-push/wiki/Migrating-from-v1.0.x-to-v1.1.x)
