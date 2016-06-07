@@ -11,7 +11,7 @@ Your app includes an update button or alerts the user to update the app.
 To avoid user confusion, app version updates must utilize the iOS built-in update mechanism.
 ```
 
-If you execute update download and installation on the app startup by showing some splash with the spinner - you should be fine. But if you'll decide to show a dialog with a prompt message "New update is available. Install it?" - according to the Apple this might confuse the user and considered as a bad practice. So, don't show any prompt messages.
+If you execute update download and installation on the app startup by showing some splash with the spinner - you should be fine. But if you'll decide to show a dialog with a prompt message _"New update is available. Install it?"_ - according to the Apple this might confuse the user and considered as a bad practice. So, don't show any prompt messages.
 
 #### Can I get banned?
 
