@@ -1,15 +1,29 @@
 In order to force update check you can call from your web page:
 ```js
-chcp.fetchUpdate(updateCallback);
+
+var options = {
+  'config-file': 'https://mydomain.com/chcp.json',
+  'request-headers': {
+    'foo': 'bar'
+  }
+};
+chcp.fetchUpdate(updateCallback, options);
 
 function updateCallback(error, data) {
   // do some work
 }
 ```
+where:
+- `updateCallback` - callback function, that get's called when we finished/failed to download new update from the server.
+- `options` - additional options to the request. If not set - preferences from `config.xml` are used.
 
-Callback function gets called with two parameters:
-- `error` - error if any happened during the update check; `null` if everything went fine;
-- `data` - additional data, sent from the native side. For now it can be ignored.
+Callback function receives two parameters:
+ -`error` - error if any happened during the update check; `null` if everything went fine;
+ -`data` - additional data, sent from the native side. For now it can be ignored.
+
+Options can have two properties:
+- `config-file` - url of the chcp.json config on the server. Plugin will use this one instead of `<config-file url="">` from the `config.xml`.
+- `request-headers` - additional HTTP headers, that will be added to all requests in update download process, including loading configs and new/changed files.
 
 Let's assume that in `index.html` page we have some button, by clicking on which we want to fetch the update. In order to do that we need to:
 
