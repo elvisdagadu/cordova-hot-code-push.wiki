@@ -1,6 +1,6 @@
 **DEPRECATED**
 
-**This method is deprecated since v1.4.0. Since you use it only to set chcp.json url - instead, please, use new options parameter in fetchUpdate() method.**
+**Normally you use it only to set chcp.json url. Starting from v1.4.0 please use new options parameter in fetchUpdate() method.**
 
 Normally all plugin preferences are set through the Cordova's `config.xml`. But you can change some of them through the JavaScript module.
 
