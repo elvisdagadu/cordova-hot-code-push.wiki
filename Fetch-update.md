@@ -1,4 +1,4 @@
-In order to force update check you can call from your web page:
+You can download updates from the server by using JS API:
 ```js
 
 var options = {
@@ -72,3 +72,50 @@ app.initialize();
 ```
 
 **Be advised:** even if you call `fetchUpdate` method with a callback function - update related events are still broadcasted.
+
+### Providing headers to fetchUpdate from native side
+
+In some cases you might want to embed Cordova WebView in your native app only for some particular views. And you want to set headers to `fetchUpdate` method from native side instead of JS. Depending on the platform you can do it like this:
+
+For iOS:
+
+```objective-c
+#import "HCPFetchUpdateOptions.h"
+
+@implementation MyClass
+
+// ...some other methods...
+
+- (void)setupCHCPPlugin {
+    NSURL *configFileURL = [NSURL URLWithString:@"http://mydomain.com/chcp.json"];
+    NSDictionary *requestHeaders = @{@"foo": @"bar"};
+    HCPFetchUpdateOptions *options = [[HCPFetchUpdateOptions alloc] initWithConfigURL:configFileURL requestHeaders:requestHeaders];
+    
+    chcpPluginInstance.defaultFetchUpdateOptions = options;
+}
+
+@end
+```
+
+For Android:
+```java
+import com.nordnetab.chcp.main.config.FetchUpdateOptions;
+
+public class MyClass {
+ 
+    // ...some other methods...
+
+    private void setupCHCPPlugin() {
+        final String configFileURL = "http://mydomain.com/chcp.json";
+        final Map<String, String> requestHeaders = new HashMap<String, String>();
+        requestHeaders.put("foo", "bar");
+
+        final FetchUpdateOptions options = new FetchUpdateOptions(configFileURL, requestHeaders);
+
+        chcpPluginInstance.setDefaultFetchUpdateOptions(options);
+    }
+    
+}
+```
+
+Be advised, that if you pass update options from JS side - plugin will use them instead of the default ones.
