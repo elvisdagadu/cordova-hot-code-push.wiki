@@ -28,3 +28,4 @@
   - [Migrating from v1.2.x to v1.3.x](https://github.com/nordnet/cordova-hot-code-push/wiki/Migrating-from-v1.2.x-to-v1.3.x)
   - [Migrating from v1.0.x to v1.1.x](https://github.com/nordnet/cordova-hot-code-push/wiki/Migrating-from-v1.0.x-to-v1.1.x)
 - [Contributors](https://github.com/nordnet/cordova-hot-code-push/wiki/Contributors)
+- [Small issue creation guide](https://github.com/nordnet/cordova-hot-code-push/wiki/Small-issue-creation-guide)
