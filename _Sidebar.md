@@ -18,6 +18,7 @@
   - [Fetch update](https://github.com/nordnet/cordova-hot-code-push/wiki/Fetch-update)
   - [Install update](https://github.com/nordnet/cordova-hot-code-push/wiki/Install-update)
   - [Check if update was loaded and ready to be installed](https://github.com/nordnet/cordova-hot-code-push/wiki/Check-if-update-was-loaded-and-ready-to-be-installed)
+  - [Get version information](https://github.com/nordnet/cordova-hot-code-push/wiki/Get-version-information)
   - [Change plugin preferences on runtime](https://github.com/nordnet/cordova-hot-code-push/wiki/Change-plugin-preferences-on-runtime)
   - [Request application update through the store](https://github.com/nordnet/cordova-hot-code-push/wiki/Request-application-update-through-the-store)
   - [Error codes](https://github.com/nordnet/cordova-hot-code-push/wiki/Error-codes)
