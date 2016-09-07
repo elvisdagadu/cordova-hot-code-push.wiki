@@ -67,6 +67,14 @@ Defines when to perform the update. Supported values are:
 - `resume` - install the update when application is resumed from background state.
 - `now` - install update as soon as it has been downloaded.
 
+```json
+{
+  "content_url": "https://5027caf9.ngrok.com",
+  "release": "2015.09.05-12.20.15",
+  "update": "resume"
+}
+```
+
 You can disable automatic installation through the JavaScript. How to do that - read in [JavaScript module](https://github.com/nordnet/cordova-hot-code-push/wiki/JavaScript-module) section.
 
 ##### android_identifier
