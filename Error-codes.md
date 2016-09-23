@@ -37,3 +37,4 @@ List of errors:
 - `INSTALLATION_ALREADY_IN_PROGRESS` - error is thrown when we try to call `chcp.installUpdate`, but installation is already in progress. Error code value is `-16`.
 - `DOWNLOAD_ALREADY_IN_PROGRESS` - error is thrown when we try to call `chcp.fetchUpdate`, but download is already in progress. Error code value is `-17`.
 - `ASSETS_FOLDER_IS_NOT_YET_INSTALLED` - error usually occur when we try to call `chcp` methods, while plugin is copying bundled sources on the external storage. This can happen only on the very first launch. Eventually this error will be removed. Error code value is `-18`.
+- `NEW_APPLICATION_CONFIG_IS_INVALID` - error is thrown when plugin loaded new application's config from the server, but it has some invalid configuration in it. Most likely - missing `content_url` or `release` property. error code value is `-19`.
