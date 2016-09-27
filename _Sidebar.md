@@ -1,6 +1,7 @@
 - [Description](https://github.com/nordnet/cordova-hot-code-push/wiki)
 - [Supported platforms](https://github.com/nordnet/cordova-hot-code-push/wiki/Supported-platforms)
 - [App Store FAQ](https://github.com/nordnet/cordova-hot-code-push/wiki/App-Store-FAQ)
+- [Usage Limitations](https://github.com/nordnet/cordova-hot-code-push/wiki/Usage-Limitations)
 - [Installation](https://github.com/nordnet/cordova-hot-code-push/wiki/Installation)
 - **Quick start guides**
   - [Cordova application](https://github.com/nordnet/cordova-hot-code-push/wiki/Quick-start-guide-for-Cordova-project)
