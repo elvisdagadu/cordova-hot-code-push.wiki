@@ -6,7 +6,7 @@ When you develop your app locally - the general process looks like that:
 
 To see the results for even a smallest change you need to rebuild and restart the app. And that can take a while. And it is kind of boring.
 
-In order to speed this up - you can use [Hot Code Push Local Development Add-on](https://github.com/nordnet/cordova-hot-code-push-local-dev-addon). Setup is pretty simple:
+In order to speed this up - you can use [Hot Code Push Local Development Add-on](https://github.com/elvisdagadu/cordova-hot-code-push-local-dev-addon). Setup is pretty simple:
 
 1. Add the plugin to the project.
 2. Start local server by executing `cordova-hcp server`.

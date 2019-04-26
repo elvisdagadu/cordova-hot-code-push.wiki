@@ -1,4 +1,4 @@
-[Cordova Hot Code Push CLI client](https://github.com/nordnet/cordova-hot-code-push-cli) is a command line utility that will help you with development and deployment of your web project.
+[Cordova Hot Code Push CLI client](https://github.com/elvisdagadu/cordova-hot-code-push-cli) is a command line utility that will help you with development and deployment of your web project.
 
 With it you can:
 - generate both `chcp.json` and `chcp.manifest` files, so you wouldn't have to do it manually;

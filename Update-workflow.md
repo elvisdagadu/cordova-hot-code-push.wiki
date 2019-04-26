@@ -1,6 +1,6 @@
 Before overloading your head with all the configuration stuff - let us describe to you the update workflow of the plugin. In general, without any technical details.
 
-![Update workflow](https://github.com/nordnet/cordova-hot-code-push/blob/master/docs/images/update-workflow.png?raw=true)
+![Update workflow](https://github.com/elvisdagadu/cordova-hot-code-push/blob/master/docs/images/update-workflow.png?raw=true)
 
 1. User opens your application.
 2. Plugin get's initialized and it launches update loader in the background thread.

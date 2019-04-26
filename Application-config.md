@@ -10,7 +10,7 @@ Simplest example is:
 
 It should be placed in your `www` folder as `chcp.json` file. It is packed with the application and describes the version of the project that is installed on the device from the store.
 
-You can either create it manually, or let `cordova-hcp` utility to do it for you. Just run `cordova-hcp init` in your project's root folder, and then on every new build execute `cordova-hcp build`. For more details [read the documentation](https://github.com/nordnet/cordova-hot-code-push-cli) for the CLI client.
+You can either create it manually, or let `cordova-hcp` utility to do it for you. Just run `cordova-hcp init` in your project's root folder, and then on every new build execute `cordova-hcp build`. For more details [read the documentation](https://github.com/elvisdagadu/cordova-hot-code-push-cli) for the CLI client.
 
 ##### content_url
 URL on the server, where all your project files are located. Plugin will use it as a base url to download content manifest and all updated files. **This is a required option**.
@@ -57,7 +57,7 @@ At some point we release a new version and publish it on the server with the con
 }
 ```
 
-When plugin loads that new config from the server and sees, that it's `min_native_interface` is higher then the `<native-interface />` in `config.xml` - it's not gonna load new release. Instead, it will send `chcp_updateLoadFailed` notification with error, stating that application update is required. In details this is described in [Request application update through the store](https://github.com/nordnet/cordova-hot-code-push/wiki/Request-application-update-through-the-store) section below.
+When plugin loads that new config from the server and sees, that it's `min_native_interface` is higher then the `<native-interface />` in `config.xml` - it's not gonna load new release. Instead, it will send `chcp_updateLoadFailed` notification with error, stating that application update is required. In details this is described in [Request application update through the store](https://github.com/elvisdagadu/cordova-hot-code-push/wiki/Request-application-update-through-the-store) section below.
 
 **Note:** right now you can't specify different values for `min_native_interface` for different platforms. But this can be added later, if needed.
 
@@ -75,7 +75,7 @@ Defines when to perform the update. Supported values are:
 }
 ```
 
-You can disable automatic installation through the JavaScript. How to do that - read in [JavaScript module](https://github.com/nordnet/cordova-hot-code-push/wiki/JavaScript-module) section.
+You can disable automatic installation through the JavaScript. How to do that - read in [JavaScript module](https://github.com/elvisdagadu/cordova-hot-code-push/wiki/JavaScript-module) section.
 
 ##### android_identifier
 Package name of the Android version of the application. If defined - used to redirect user to the applications page on the Google Play Store.
